@@ -1,0 +1,14 @@
+Coder Buddy • PUBLIC EDITION
+
+Open the working app in any modern browser
+https://div68143.github.io/Coder_buddy/
+
+Repository
+https://github.com/Div68143/Coder_buddy
+
+GitHub revision
+ef27c08cd11d016aeddc3deaff035f4ca298281c
+
+See README.md for usage and local setup. The workflow is in .github/workflows.
+
+Open index.html to run the editor locally.
